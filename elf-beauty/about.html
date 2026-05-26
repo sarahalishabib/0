@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official e.l.f Cosmetics website featuring makeup, skincare, beauty products, and cosmetics collections." />
+  <meta name="keywords" content="e.l.f Cosmetics, makeup, skincare, beauty products, cosmetics" />
+  <meta name="author" content="Sara, Ranya, Noor, Hussain, Khalifa" />
+  <title>About Us — elf. Beauty</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg" />
+  <link rel="apple-touch-icon" href="images/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="ticker-wrap" aria-label="Promotional ticker">
+    <div class="ticker" aria-hidden="true">
+      <span>✦ Cruelty-Free &amp; Vegan</span>
+      <span>✦ 100% Vegan Since 2004</span>
+      <span>✦ Beauty for Every Body</span>
+      <span>✦ PETA Certified</span>
+      <span>✦ Leaping Bunny Approved</span>
+      <span>✦ Cruelty-Free &amp; Vegan</span>
+      <span>✦ 100% Vegan Since 2004</span>
+      <span>✦ Beauty for Every Body</span>
+      <span>✦ PETA Certified</span>
+      <span>✦ Leaping Bunny Approved</span>
+    </div>
+  </div>
+
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="elf. Beauty home"><img src="images/logo.jpeg" alt="elf. Beauty logo" class="nav-logo-img" /></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-cart" aria-label="Shopping cart">♥<span class="cart-count">0</span></button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <header class="page-hero">
+    <h1>Our Story</h1>
+    <p>Beauty for every body — bold, inclusive, and unapologetically affordable since 2004.</p>
+  </header>
+
+  <!-- ABOUT MAIN -->
+  <section class="about-section" aria-labelledby="about-main-title">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <img src="images/about-hero.svg" alt="elf. Beauty brand campaign — warm earthy tones showcasing diversity in beauty" class="about-img" />
+      </div>
+      <div class="about-text reveal">
+        <h2 id="about-main-title">Democratising Beauty Since 2004</h2>
+        <p>We started with a simple belief: luxury-quality beauty shouldn't cost a fortune. Founded by two friends with a dream and a dollar, elf. Beauty was born to challenge everything the beauty industry said was "normal."</p>
+        <p>Today we're a global brand, but our mission hasn't changed one bit. Every formula is 100% vegan and cruelty-free. Every price is designed to be accessible. And every product is made for every face, every skin tone, every body.</p>
+        <p>From our iconic Lip Oil to the cult-favourite Power Grip Primer, we prove that clean, effective beauty is for everyone.</p>
+        <ul class="values-list" aria-label="Our core values">
+          <li>100% Vegan &amp; Cruelty-Free</li>
+          <li>Inclusive for All Skin Tones</li>
+          <li>Affordable Luxury Formulas</li>
+          <li>Sustainably Minded Packaging</li>
+          <li>Dermatologist Tested Products</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION STATS -->
+  <section class="stats-section" aria-labelledby="stats-title">
+    <div class="section-title reveal">
+      <h2 id="stats-title" class="stats-heading">By the Numbers</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="reveal stats-item">
+        <div class="stats-number">20+</div>
+        <p class="stats-label">Years in beauty</p>
+      </div>
+      <div class="reveal stats-item">
+        <div class="stats-number">$1</div>
+        <p class="stats-label">Where it all started</p>
+      </div>
+      <div class="reveal stats-item">
+        <div class="stats-number">100%</div>
+        <p class="stats-label">Vegan &amp; cruelty-free</p>
+      </div>
+      <div class="reveal stats-item">
+        <div class="stats-number">50M+</div>
+        <p class="stats-label">Customers worldwide</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team-section" aria-labelledby="team-title">
+    <div class="section-title reveal">
+      <h2 id="team-title">Meet the Faces Behind elf.</h2>
+      <p>The passionate people who make bold beauty possible</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <img src="images/team-1.svg" alt="Taraneh Tehrani, Chief Creative Officer at elf. Beauty" class="team-avatar" />
+        <h3 class="team-name">Taraneh Tehrani</h3>
+        <p class="team-role">Chief Creative Officer</p>
+      </div>
+      <div class="team-card reveal">
+        <img src="images/team-2.svg" alt="Jordan Ellis, Head of Product at elf. Beauty" class="team-avatar" />
+        <h3 class="team-name">Jordan Ellis</h3>
+        <p class="team-role">Head of Product</p>
+      </div>
+      <div class="team-card reveal">
+        <img src="images/team-3.svg" alt="Mia Okafor, Director of Sustainability at elf. Beauty" class="team-avatar" />
+        <h3 class="team-name">Mia Okafor</h3>
+        <p class="team-role">Director of Sustainability</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline-section" aria-labelledby="timeline-title">
+    <div class="section-title reveal">
+      <h2 id="timeline-title">Our Journey</h2>
+    </div>
+    <div class="timeline-wrap">
+      <div class="timeline-line"></div>
+
+      <div class="reveal timeline-row">
+        <div class="timeline-left">
+          <h3 class="timeline-year timeline-year--rose">2004</h3>
+          <p>Founded in New York City with a $1 price point and a dream to democratise beauty.</p>
+        </div>
+        <div class="timeline-dot timeline-dot--rose"></div>
+        <div class="timeline-right"></div>
+      </div>
+
+      <div class="reveal timeline-row">
+        <div class="timeline-left"></div>
+        <div class="timeline-dot timeline-dot--gold"></div>
+        <div class="timeline-right">
+          <h3 class="timeline-year timeline-year--gold">2012</h3>
+          <p>Became 100% vegan and cruelty-free across our entire product range.</p>
+        </div>
+      </div>
+
+      <div class="reveal timeline-row">
+        <div class="timeline-left">
+          <h3 class="timeline-year timeline-year--teal">2019</h3>
+          <p>Launched on the New York Stock Exchange, proving accessible beauty is big business.</p>
+        </div>
+        <div class="timeline-dot timeline-dot--teal"></div>
+        <div class="timeline-right"></div>
+      </div>
+
+      <div class="reveal timeline-row">
+        <div class="timeline-left"></div>
+        <div class="timeline-dot timeline-dot--mauve"></div>
+        <div class="timeline-right">
+          <h3 class="timeline-year timeline-year--mauve">2026</h3>
+          <p>50M+ customers, 50+ countries, and still creating beauty for every body.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter-section" aria-labelledby="nl-title">
+    <div class="reveal">
+      <h2 id="nl-title">Join the Movement</h2>
+      <p>Be part of a beauty revolution. Subscribe for news, tips, and early access.</p>
+      <form class="newsletter-form" id="nl-form" novalidate>
+        <label for="nl-email" class="sr-only">Email address</label>
+        <input type="email" id="nl-email" class="newsletter-input" placeholder="Your email address" required aria-label="Email address" />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo.jpeg" alt="elf. Beauty" class="footer-logo-img" />
+        <p class="footer-about">Eyes. Lips. Face. Skin. — Beauty for every body.</p>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html">New Arrivals</a></li><li><a href="shop.html">Best Sellers</a></li></ul></div>
+      <div class="footer-col"><h4>Help</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Careers</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 elf. Beauty. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-icon" aria-label="Instagram">𝕀</a>
+        <a href="#" class="social-icon" aria-label="TikTok">𝕋</a>
+        <a href="#" class="social-icon" aria-label="Pinterest">𝕻</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <button id="back-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

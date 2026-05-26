@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official e.l.f Cosmetics website featuring makeup, skincare, beauty products, and cosmetics collections." />
+  <meta name="keywords" content="e.l.f Cosmetics, makeup, skincare, beauty products, cosmetics" />
+  <meta name="author" content="Sara, Ranya, Noor, Hussain, Khalifa" />
+  <title>Contact Us — elf. Beauty</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg" />
+  <link rel="apple-touch-icon" href="images/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="ticker-wrap" aria-label="Promotional ticker">
+    <div class="ticker" aria-hidden="true">
+      <span>✦ We reply within 24 hours</span>
+      <span>✦ Live Chat Available Mon–Fri</span>
+      <span>✦ Free Shipping over $35</span>
+      <span>✦ Cruelty-Free &amp; Vegan Beauty</span>
+      <span>✦ We reply within 24 hours</span>
+      <span>✦ Live Chat Available Mon–Fri</span>
+      <span>✦ Free Shipping over $35</span>
+      <span>✦ Cruelty-Free &amp; Vegan Beauty</span>
+    </div>
+  </div>
+
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="elf. Beauty home"><img src="images/logo.jpeg" alt="elf. Beauty logo" class="nav-logo-img" /></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="nav-cart" aria-label="Shopping cart">♥<span class="cart-count">0</span></button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <header class="page-hero">
+    <h1>Get in Touch</h1>
+    <p>We'd love to hear from you. Our team replies within 24 hours.</p>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" aria-labelledby="contact-section-title">
+    <h2 id="contact-section-title" class="sr-only">Contact form and information</h2>
+    <div class="contact-grid">
+
+      <!-- Contact Form -->
+      <div class="contact-form-wrap reveal">
+        <h2 class="contact-form-title">Send a Message</h2>
+        <form id="contact-form" novalidate aria-label="Contact form">
+          <div class="form-group">
+            <label class="form-label" for="cf-name">Full Name</label>
+            <input type="text" id="cf-name" class="form-input" placeholder="Your full name" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-email">Email Address</label>
+            <input type="email" id="cf-email" class="form-input" placeholder="your@email.com" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-subject">Subject</label>
+            <select id="cf-subject" class="form-select" aria-label="Message subject">
+              <option value="">Select a topic…</option>
+              <option value="order">Order Enquiry</option>
+              <option value="product">Product Question</option>
+              <option value="return">Returns &amp; Refunds</option>
+              <option value="press">Press &amp; Media</option>
+              <option value="collab">Collaboration</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-message">Your Message</label>
+            <textarea id="cf-message" class="form-textarea" placeholder="Tell us how we can help…" required aria-required="true"></textarea>
+          </div>
+          <div class="form-group form-consent">
+            <input type="checkbox" id="cf-consent" class="form-checkbox" />
+            <label for="cf-consent" class="form-consent-label">
+              I agree to elf. Beauty's <a href="#" class="consent-link">Privacy Policy</a>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="reveal">
+        <h2 class="contact-info-title">Contact Information</h2>
+
+        <div class="contact-detail">
+          <div class="contact-icon" aria-hidden="true">📍</div>
+          <div>
+            <h4>Our Headquarters</h4>
+            <p>570 10th Avenue, 6th Floor<br />New York, NY 10036, USA</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon" aria-hidden="true">📧</div>
+          <div>
+            <h4>Email Us</h4>
+            <p>hello@elfbeauty.com<br />press@elfbeauty.com</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <div>
+            <h4>Call Us</h4>
+            <p>1-800-ELF-BEAUTY<br />Mon–Fri, 9am–6pm ET</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon" aria-hidden="true">💬</div>
+          <div>
+            <h4>Live Chat</h4>
+            <p>Available on our website<br />Monday–Friday, 9am–6pm ET</p>
+          </div>
+        </div>
+
+        <div class="response-card" role="note" aria-label="Response time information">
+          <h3 class="response-card-title">Our Response Promise</h3>
+          <p class="response-card-text">We reply to every message within 24 hours on business days. For urgent order issues, call us directly — we're happy to help immediately.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP PLACEHOLDER -->
+  <section class="map-section" aria-label="Office location">
+    <div class="map-placeholder" role="img" aria-label="Map showing elf. Beauty headquarters in New York City">
+      <div class="map-pin" aria-hidden="true">📍</div>
+      <p class="map-city">New York City, USA</p>
+      <p class="map-address">570 10th Avenue, 6th Floor, NY 10036</p>
+    </div>
+  </section>
+
+  <!-- FAQ TEASER -->
+  <section class="faq-section" aria-labelledby="faq-contact-title">
+    <div class="section-title reveal">
+      <h2 id="faq-contact-title">Quick Answers</h2>
+      <p>Check out the most common questions before reaching out</p>
+    </div>
+    <div class="accordion" role="list">
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-header" aria-expanded="false" aria-controls="cfaq1">How do I track my order?<span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-body" id="cfaq1" role="region"><p>Once your order ships you'll receive a tracking email. You can also log in to your account and visit "Order History" to see real-time updates.</p></div>
+      </div>
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-header" aria-expanded="false" aria-controls="cfaq2">Can I change or cancel my order?<span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-body" id="cfaq2" role="region"><p>Orders can be modified or cancelled within 1 hour of placement. After that, our fulfilment system locks orders. Contact us immediately via phone for the best chance of catching it in time.</p></div>
+      </div>
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-header" aria-expanded="false" aria-controls="cfaq3">Do you ship internationally?<span class="accordion-icon" aria-hidden="true">+</span></button>
+        <div class="accordion-body" id="cfaq3" role="region"><p>Yes! We ship to 50+ countries. International shipping rates and delivery times are calculated at checkout based on your location. Duties and taxes may apply.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter-section" aria-labelledby="nl-contact-title">
+    <div class="reveal">
+      <h2 id="nl-contact-title">Stay Connected</h2>
+      <p>Join our mailing list for beauty tips, new arrivals, and exclusive offers.</p>
+      <form class="newsletter-form" id="nl-form" novalidate>
+        <label for="nl-email" class="sr-only">Email address</label>
+        <input type="email" id="nl-email" class="newsletter-input" placeholder="Your email address" required aria-label="Email address" />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo.jpeg" alt="elf. Beauty" class="footer-logo-img" />
+        <p class="footer-about">Eyes. Lips. Face. Skin. — Beauty for every body.</p>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html">New Arrivals</a></li><li><a href="shop.html">Best Sellers</a></li></ul></div>
+      <div class="footer-col"><h4>Help</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Press</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 elf. Beauty. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-icon" aria-label="Instagram">𝕀</a>
+        <a href="#" class="social-icon" aria-label="TikTok">𝕋</a>
+        <a href="#" class="social-icon" aria-label="Pinterest">𝕻</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <button id="back-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

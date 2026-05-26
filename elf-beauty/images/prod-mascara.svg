@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#c8a882"/><stop offset="100%" style="stop-color:#a07858"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<rect x="185" y="50" width="30" height="250" rx="15" fill="#1a0a0a"/>
+<rect x="183" y="50" width="34" height="30" rx="8" fill="#2c1010"/>
+<line x1="200" y1="310" x2="185" y2="350" stroke="rgba(26,10,10,0.5)" stroke-width="2"/>
+<line x1="200" y1="310" x2="195" y2="355" stroke="rgba(26,10,10,0.5)" stroke-width="2"/>
+<line x1="200" y1="310" x2="205" y2="355" stroke="rgba(26,10,10,0.5)" stroke-width="2"/>
+<line x1="200" y1="310" x2="215" y2="350" stroke="rgba(26,10,10,0.5)" stroke-width="2"/>
+<text x="200" y="390" text-anchor="middle" fill="rgba(26,10,10,0.6)" font-family="Georgia,serif" font-size="14">Lash N Roll</text>
+</svg>

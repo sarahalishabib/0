@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 533">
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#C8644A"/><stop offset="100%" style="stop-color:#6B2020"/></linearGradient></defs>
+<rect width="400" height="533" fill="url(#g)"/>
+<path d="M200 220 Q160 190 130 210 Q160 240 200 260 Q240 240 270 210 Q240 190 200 220Z" fill="rgba(255,200,180,0.7)"/>
+<path d="M200 220 Q160 240 130 210 Q160 250 200 260 Q240 250 270 210 Q240 240 200 220Z" fill="rgba(255,120,100,0.4)"/>
+<text x="200" y="430" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-family="Georgia,serif" font-style="italic" font-size="32">Lips</text>
+</svg>

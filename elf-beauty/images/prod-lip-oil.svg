@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#f0c8b8"/><stop offset="100%" style="stop-color:#d4967a"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<rect x="165" y="60" width="70" height="240" rx="12" fill="rgba(26,10,10,0.85)"/>
+<rect x="175" y="50" width="50" height="25" rx="8" fill="rgba(26,10,10,0.9)"/>
+<text x="200" y="215" text-anchor="middle" fill="rgba(201,168,76,0.9)" font-family="Georgia,serif" font-style="italic" font-size="14">elf.</text>
+<text x="200" y="350" text-anchor="middle" fill="rgba(26,10,10,0.6)" font-family="Georgia,serif" font-size="16">Glow Reviver</text>
+</svg>

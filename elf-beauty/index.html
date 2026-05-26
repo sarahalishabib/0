@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official e.l.f Cosmetics website featuring makeup, skincare, beauty products, and cosmetics collections." />
+  <meta name="keywords" content="e.l.f Cosmetics, makeup, skincare, beauty products, cosmetics" />
+  <meta name="author" content="Sara, Ranya, Noor, Hussain, Khalifa" />
+  <title>elf. Beauty — Eyes. Lips. Face. Skin.</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg" />
+  <link rel="apple-touch-icon" href="images/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap" aria-label="Promotional ticker">
+    <div class="ticker" aria-hidden="true">
+      <span>✦ Limited Offers</span>
+      <span>✦ Free Shipping on orders over $35</span>
+      <span>✦ Up to 50% Off Selected Items</span>
+      <span>✦ Best Sellers Restocked</span>
+      <span>✦ New Arrivals Just Dropped</span>
+      <span>✦ Cruelty-Free &amp; Vegan Beauty</span>
+      <span>✦ Limited Offers</span>
+      <span>✦ Free Shipping on orders over $35</span>
+      <span>✦ Up to 50% Off Selected Items</span>
+      <span>✦ Best Sellers Restocked</span>
+      <span>✦ New Arrivals Just Dropped</span>
+      <span>✦ Cruelty-Free &amp; Vegan Beauty</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="elf. Beauty home"><img src="images/logo.jpeg" alt="elf. Beauty logo" class="nav-logo-img" /></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-cart" aria-label="Shopping cart" title="View cart">
+      ♥
+      <span class="cart-count" aria-live="polite">0</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- SALE RIBBON — disappearing element: hidden by default (display:none), shown via JS after 2s, dismissed on click -->
+  <div id="sale-ribbon" class="sale-ribbon" role="status" title="Click to dismiss">
+    🌟 50% OFF today only! →
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Hero banner">
+    <div class="hero-content">
+      <span class="hero-tag">New Collection 2026</span>
+      <h1>Forever with<br /><em>Glow Reviver</em> 💋</h1>
+      <p>Luxury beauty for every body. Bold colours, clean formulas, and unstoppable glow — starting at $14.</p>
+      <div class="hero-btns">
+        <a href="shop.html" class="btn btn-primary">Shop Now</a>
+        <a href="about.html" class="btn btn-outline">Our Story</a>
+      </div>
+      <!-- Audio player (multimedia element 1) — real audio file -->
+      <div class="audio-player" role="region" aria-label="Audio player">
+        <button class="audio-play-btn" id="audio-play" aria-label="Play/pause audio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <div class="audio-info">
+          <div class="audio-title">Girlhood Is Forever — Glow Reviver</div>
+          <div id="audio-time" class="audio-time">0:00 / 0:00</div>
+          <div class="audio-progress" id="audio-progress-wrap">
+            <div class="audio-progress-bar" id="audio-progress-bar"></div>
+          </div>
+        </div>
+        <!-- Hidden native audio element -->
+        <audio id="real-audio" preload="metadata">
+          <source src="media/Girlhood Is Forever with Glow Reviver 💋.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+    </div>
+    <!-- Animated decorative bars -->
+    <div class="hero-deco" aria-hidden="true">
+      <div class="hero-bar"></div>
+      <div class="hero-bar"></div>
+      <div class="hero-bar"></div>
+      <div class="hero-bar"></div>
+      <div class="hero-bar"></div>
+      <div class="hero-bar"></div>
+      <div class="hero-bar"></div>
+      <div class="hero-bar"></div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES — 3-col layout -->
+  <section class="categories-bg" aria-labelledby="cat-title">
+    <div class="section-title reveal">
+      <h2 id="cat-title">Shop by Category</h2>
+      <p>Find your perfect finish across our four iconic collections</p>
+    </div>
+    <div class="category-grid">
+      <a href="shop.html?cat=eyes" class="cat-card reveal" tabindex="0" aria-label="Shop Eyes collection">
+        <img src="images/cat-eyes.svg" alt="Eyes makeup collection — mascaras, eyeliners, eyeshadows" class="cat-bg" />
+        <div class="cat-card-inner"><span class="cat-label">Eyes</span></div>
+      </a>
+      <a href="shop.html?cat=lips" class="cat-card reveal" tabindex="0" aria-label="Shop Lips collection">
+        <img src="images/cat-lips.svg" alt="Lips makeup collection — lipsticks, lip oils, glosses" class="cat-bg" />
+        <div class="cat-card-inner"><span class="cat-label">Lips</span></div>
+      </a>
+      <a href="shop.html?cat=face" class="cat-card reveal" tabindex="0" aria-label="Shop Face collection">
+        <img src="images/cat-face.svg" alt="Face makeup collection — foundations, blush, bronzer" class="cat-bg" />
+        <div class="cat-card-inner"><span class="cat-label">Face</span></div>
+      </a>
+      <a href="shop.html?cat=skincare" class="cat-card reveal" tabindex="0" aria-label="Shop Skin Care collection">
+        <img src="images/cat-skincare.svg" alt="Skin Care collection — serums, moisturisers, primers" class="cat-bg" />
+        <div class="cat-card-inner"><span class="cat-label">Skin Care</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner" aria-labelledby="promo-title">
+    <div class="promo-inner reveal">
+      <p class="promo-tag">Limited Time Offer</p>
+      <h2 id="promo-title">Special Discount<br /><em>Up To 50%</em></h2>
+      <p class="promo-sub">On your favourite best-sellers. Today only.</p>
+      <a href="shop.html" class="btn btn-outline btn-gold">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- BESTSELLERS — 3-column grid -->
+  <section class="bestsellers-bg" aria-labelledby="bs-title">
+    <div class="section-title reveal">
+      <h2 id="bs-title">Best Sellers</h2>
+      <p>The products everyone's obsessing over right now</p>
+    </div>
+    <div class="products-grid">
+
+      <article class="product-card reveal" data-category="lips">
+        <div class="product-img-wrap">
+          <img src="images/prod-lip-oil.svg" alt="Glow Reviver Lip Oil — nourishing tinted lip oil" class="product-img" />
+          <span class="product-badge badge-bestseller">Best Seller</span>
+          <button class="product-wishlist" aria-label="Add Glow Reviver Lip Oil to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Glow Reviver Lip Oil</h3>
+          <p class="product-sub">Tinted &amp; nourishing</p>
+          <div class="product-price">
+            <span class="price-current">$14</span>
+            <span class="price-old">$18</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-category="face">
+        <div class="product-img-wrap">
+          <img src="images/prod-primer.svg" alt="Power Grip Primer — hydrating grip primer" class="product-img" />
+          <span class="product-badge badge-new">New</span>
+          <button class="product-wishlist" aria-label="Add Power Grip Primer to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Power Grip Primer</h3>
+          <p class="product-sub">Hydrating grip formula</p>
+          <div class="product-price">
+            <span class="price-current">$10</span>
+            <span class="price-old">$14</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-category="face">
+        <div class="product-img-wrap">
+          <img src="images/prod-blush.svg" alt="Halo Glow Blush — liquid blush for a dewy glow" class="product-img" />
+          <span class="product-badge badge-sale">Sale</span>
+          <div class="sale-corner-ribbon">50% OFF</div>
+          <button class="product-wishlist" aria-label="Add Halo Glow Blush to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Halo Glow Blush</h3>
+          <p class="product-sub">Liquid blush, dewy finish</p>
+          <div class="product-price">
+            <span class="price-current">$12</span>
+            <span class="price-old">$16</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+    </div>
+    <div class="view-all-wrap">
+      <a href="shop.html" class="btn btn-primary reveal">View All Products</a>
+    </div>
+  </section>
+
+  <!-- GALLERY with LIGHTBOX (5+ images) -->
+  <!-- GALLERY with LIGHTBOX -->
+  <section class="gallery-bg" aria-labelledby="gallery-title">
+    <div class="section-title reveal">
+      <h2 id="gallery-title">The Look Book</h2>
+      <p>Tap any image to explore the full campaign</p>
+    </div>
+        <div class="gallery-grid" role="list">
+
+      <div class="gallery-item reveal" role="listitem" tabindex="0"
+           aria-label="Gallery image 1: Glow Reviver Lip Oil"
+           onkeydown="if(event.key==='Enter')this.click()">
+        <img src="images/collection1.svg"
+             data-product-src="images/prodlipoil.png"
+             alt="Glow Reviver Lip Oil product campaign shot"
+             class="gallery-img" />
+        <div class="gallery-overlay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></div>
+      </div>
+
+      <div class="gallery-item reveal" role="listitem" tabindex="0"
+           aria-label="Gallery image 2: Power Grip Primer"
+           onkeydown="if(event.key==='Enter')this.click()">
+        <img src="images/collection2.svg"
+             data-product-src="images/prodprimer.png"
+             alt="Power Grip Primer ethereal blue campaign"
+             class="gallery-img" />
+        <div class="gallery-overlay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></div>
+      </div>
+
+      <div class="gallery-item reveal" role="listitem" tabindex="0"
+           aria-label="Gallery image 3: Halo Glow Blush"
+           onkeydown="if(event.key==='Enter')this.click()">
+        <img src="images/collection3.svg"
+             data-product-src="images/prodblush.png"
+             alt="Halo Glow Blush fresh green-tinted campaign"
+             class="gallery-img" />
+        <div class="gallery-overlay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></div>
+      </div>
+
+      <div class="gallery-item reveal" role="listitem" tabindex="0"
+           aria-label="Gallery image 4: Lash N Roll Mascara"
+           onkeydown="if(event.key==='Enter')this.click()">
+        <img src="images/collection4.svg"
+             data-product-src="images/prodmascara.png"
+             alt="Lash N Roll Mascara purple editorial campaign"
+             class="gallery-img" />
+        <div class="gallery-overlay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></div>
+      </div>
+
+      <div class="gallery-item reveal" role="listitem" tabindex="0"
+           aria-label="Gallery image 5: Putty Bronzer"
+           onkeydown="if(event.key==='Enter')this.click()">
+        <img src="images/collection5.svg"
+             data-product-src="images/prodbronzer.png"
+             alt="Putty Bronzer warm golden campaign"
+             class="gallery-img" />
+        <div class="gallery-overlay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIDEO (multimedia element 2) -->
+  <section class="video-section" aria-labelledby="video-title">
+    <div class="reveal">
+      <h2 id="video-title">See It in Action</h2>
+      <p>Watch the Glow Reviver campaign come to life</p>
+    </div>
+    <div class="video-container reveal">
+      <video
+        controls
+        preload="metadata"
+        poster="images/logo.jpeg"
+        aria-label="elf. Beauty Glow Reviver campaign video"
+        class="campaign-video"
+      >
+        <source src="media/campaign.mp4" type="video/mp4" />
+        <p class="video-fallback">
+          Your browser doesn't support HTML5 video.<br />
+          <a href="media/_Video_.mp4">Download the campaign video</a>
+        </p>
+      </video>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION -->
+  <section class="faq-section" aria-labelledby="faq-title">
+    <div class="section-title reveal">
+      <h2 id="faq-title">Common Questions</h2>
+    </div>
+    <div class="accordion" role="list">
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-header" aria-expanded="false" aria-controls="faq1">
+          Is elf. Beauty cruelty-free?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body" id="faq1" role="region">
+          <p>Yes! Every single elf. product is 100% vegan and cruelty-free. We never test on animals and never will. We're certified by PETA and Leaping Bunny.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-header" aria-expanded="false" aria-controls="faq2">
+          How long does shipping take?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body" id="faq2" role="region">
+          <p>Standard shipping takes 3–5 business days. Orders over $35 qualify for free standard shipping. Express 2-day shipping is available at checkout.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-header" aria-expanded="false" aria-controls="faq3">
+          What is your return policy?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body" id="faq3" role="region">
+          <p>We accept returns within 30 days of purchase on unopened items. For hygiene reasons, opened cosmetics cannot be returned unless defective. Please contact our support team to initiate a return.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-header" aria-expanded="false" aria-controls="faq4">
+          Are the products safe for sensitive skin?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body" id="faq4" role="region">
+          <p>Most of our products are formulated to be dermatologist-tested and suitable for sensitive skin. Always check ingredient lists if you have specific allergies. Our Holy Hydration line is particularly gentle.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section" aria-labelledby="nl-title">
+    <div class="reveal">
+      <h2 id="nl-title">Join the Beauty Club</h2>
+      <p>Get 15% off your first order, early access to sales, and exclusive beauty tips.</p>
+      <form class="newsletter-form" id="nl-form" novalidate>
+        <label for="nl-email" class="sr-only">Email address</label>
+        <input type="email" id="nl-email" class="newsletter-input" placeholder="Your email address" required aria-label="Email address for newsletter" />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo.jpeg" alt="elf. Beauty" class="footer-logo-img" />
+        <p class="footer-about">Eyes. Lips. Face. Skin. — Beauty for every body. Premium cosmetics that don't compromise on quality or conscience.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Eyes</a></li>
+          <li><a href="shop.html">Lips</a></li>
+          <li><a href="shop.html">Face</a></li>
+          <li><a href="shop.html">Skin Care</a></li>
+          <li><a href="shop.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Affiliates</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 elf. Beauty. All rights reserved.</p>
+      <div class="footer-socials" aria-label="Social media links">
+        <a href="#" class="social-icon" aria-label="Instagram">𝕀</a>
+        <a href="#" class="social-icon" aria-label="TikTok">𝕋</a>
+        <a href="#" class="social-icon" aria-label="Pinterest">𝕻</a>
+        <a href="#" class="social-icon" aria-label="YouTube">𝕐</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+    <button id="lb-close" class="lb-close" aria-label="Close lightbox">✕</button>
+    <button id="lb-prev" class="lb-nav" aria-label="Previous image">‹</button>
+    <div class="lb-img-wrap">
+      <img id="lightbox-img" src="" alt="Expanded gallery image" />
+    </div>
+    <button id="lb-next" class="lb-nav" aria-label="Next image">›</button>
+    <p id="lb-caption" class="lb-caption"></p>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- BACK TO TOP -->
+  <button id="back-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

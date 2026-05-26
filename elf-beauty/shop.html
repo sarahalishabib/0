@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official e.l.f Cosmetics website featuring makeup, skincare, beauty products, and cosmetics collections." />
+  <meta name="keywords" content="e.l.f Cosmetics, makeup, skincare, beauty products, cosmetics" />
+  <meta name="author" content="Sara, Ranya, Noor, Hussain, Khalifa" />
+  <title>Shop — elf. Beauty</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg" />
+  <link rel="apple-touch-icon" href="images/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap" aria-label="Promotional ticker">
+    <div class="ticker" aria-hidden="true">
+      <span>✦ Free Shipping on orders over $35</span>
+      <span>✦ Up to 50% Off Selected Items</span>
+      <span>✦ Best Sellers Restocked</span>
+      <span>✦ New Arrivals Just Dropped</span>
+      <span>✦ Cruelty-Free &amp; Vegan Beauty</span>
+      <span>✦ Free Shipping on orders over $35</span>
+      <span>✦ Up to 50% Off Selected Items</span>
+      <span>✦ Best Sellers Restocked</span>
+      <span>✦ New Arrivals Just Dropped</span>
+      <span>✦ Cruelty-Free &amp; Vegan Beauty</span>
+    </div>
+  </div>
+
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="elf. Beauty home"><img src="images/logo.jpeg" alt="elf. Beauty logo" class="nav-logo-img" /></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-cart" aria-label="Shopping cart">♥<span class="cart-count">0</span></button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero" aria-label="Shop page header">
+    <h1>The Full Collection</h1>
+    <p>Premium beauty from $10 — cruelty-free, vegan, and unstoppable.</p>
+  </header>
+
+  <!-- SHOP SECTION -->
+  <section class="shop-section" aria-labelledby="shop-title">
+    <h2 id="shop-title" class="sr-only">All Products</h2>
+
+    <!-- Filter Buttons -->
+    <div class="shop-filters reveal" role="group" aria-label="Filter products by category">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="eyes">Eyes</button>
+      <button class="filter-btn" data-filter="lips">Lips</button>
+      <button class="filter-btn" data-filter="face">Face</button>
+      <button class="filter-btn" data-filter="skincare">Skin Care</button>
+      <button class="filter-btn" data-filter="sale">On Sale</button>
+    </div>
+
+    <div class="products-grid">
+
+      <article class="product-card reveal" data-category="lips sale">
+        <div class="product-img-wrap">
+          <img src="images/prod-lip-oil.svg" alt="Glow Reviver Lip Oil — tinted nourishing lip oil in rosewood" class="product-img" />
+          <span class="product-badge badge-sale">Sale</span>
+          <div class="sale-corner-ribbon">50% OFF</div>
+          <button class="product-wishlist" aria-label="Save Glow Reviver Lip Oil to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Glow Reviver Lip Oil</h3>
+          <p class="product-sub">Tinted &amp; nourishing • Lips</p>
+          <div class="product-price">
+            <span class="price-current">$14</span>
+            <span class="price-old">$18</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-category="face sale">
+        <div class="product-img-wrap">
+          <img src="images/prod-primer.svg" alt="Power Grip Primer — gel-based hydrating primer" class="product-img" />
+          <span class="product-badge badge-sale">Sale</span>
+          <div class="sale-corner-ribbon">50% OFF</div>
+          <button class="product-wishlist" aria-label="Save Power Grip Primer to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Power Grip Primer</h3>
+          <p class="product-sub">Hydrating grip formula • Face</p>
+          <div class="product-price">
+            <span class="price-current">$10</span>
+            <span class="price-old">$14</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-category="face sale">
+        <div class="product-img-wrap">
+          <img src="images/prod-blush.svg" alt="Halo Glow Blush — liquid blush for radiant glow" class="product-img" />
+          <span class="product-badge badge-sale">Sale</span>
+          <div class="sale-corner-ribbon">50% OFF</div>
+          <button class="product-wishlist" aria-label="Save Halo Glow Blush to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Halo Glow Blush</h3>
+          <p class="product-sub">Liquid blush, dewy finish • Face</p>
+          <div class="product-price">
+            <span class="price-current">$12</span>
+            <span class="price-old">$16</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-category="eyes">
+        <div class="product-img-wrap">
+          <img src="images/prod-mascara.svg" alt="Lash N Roll Mascara — volumising and lengthening mascara" class="product-img" />
+          <span class="product-badge badge-bestseller">Best Seller</span>
+          <button class="product-wishlist" aria-label="Save Lash N Roll Mascara to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Lash N Roll Mascara</h3>
+          <p class="product-sub">Volumising &amp; lengthening • Eyes</p>
+          <div class="product-price">
+            <span class="price-current">$12</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-category="face sale">
+        <div class="product-img-wrap">
+          <img src="images/prod-bronzer.svg" alt="Putty Bronzer — soft-matte bronzing powder" class="product-img" />
+          <span class="product-badge badge-sale">Sale</span>
+          <div class="sale-corner-ribbon">50% OFF</div>
+          <button class="product-wishlist" aria-label="Save Putty Bronzer to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Putty Bronzer</h3>
+          <p class="product-sub">Soft-matte finish • Face</p>
+          <div class="product-price">
+            <span class="price-current">$10</span>
+            <span class="price-old">$14</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-category="skincare">
+        <div class="product-img-wrap">
+          <img src="images/prod-serum.svg" alt="Holy Hydration Serum — intensive hydration for all skin types" class="product-img" />
+          <span class="product-badge badge-new">New</span>
+          <button class="product-wishlist" aria-label="Save Holy Hydration Serum to wishlist">♡</button>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Holy Hydration Serum</h3>
+          <p class="product-sub">Intensive moisture • Skin Care</p>
+          <div class="product-price">
+            <span class="price-current">$18</span>
+          </div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section" aria-labelledby="nl-title">
+    <div class="reveal">
+      <h2 id="nl-title">Get Early Access</h2>
+      <p>Subscribe to be the first to know about new launches and exclusive discounts.</p>
+      <form class="newsletter-form" id="nl-form" novalidate>
+        <label for="nl-email" class="sr-only">Email address</label>
+        <input type="email" id="nl-email" class="newsletter-input" placeholder="Your email address" required aria-label="Email address" />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo.jpeg" alt="elf. Beauty" class="footer-logo-img" />
+        <p class="footer-about">Eyes. Lips. Face. Skin. — Beauty for every body.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Eyes</a></li>
+          <li><a href="shop.html">Lips</a></li>
+          <li><a href="shop.html">Face</a></li>
+          <li><a href="shop.html">Skin Care</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 elf. Beauty. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-icon" aria-label="Instagram">𝕀</a>
+        <a href="#" class="social-icon" aria-label="TikTok">𝕋</a>
+        <a href="#" class="social-icon" aria-label="Pinterest">𝕻</a>
+        <a href="#" class="social-icon" aria-label="YouTube">𝕐</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <button id="back-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 533">
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#5A9E8F"/><stop offset="100%" style="stop-color:#1A4040"/></linearGradient></defs>
+<rect width="400" height="533" fill="url(#g)"/>
+<circle cx="200" cy="220" r="80" fill="rgba(255,220,200,0.25)"/>
+<circle cx="200" cy="220" r="55" fill="rgba(255,220,200,0.2)"/>
+<circle cx="200" cy="220" r="30" fill="rgba(255,220,200,0.25)"/>
+<text x="200" y="430" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-family="Georgia,serif" font-style="italic" font-size="32">Face</text>
+</svg>

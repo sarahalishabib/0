@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#e8c4b8"/><stop offset="100%" style="stop-color:#c88070"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<rect x="130" y="120" width="140" height="100" rx="16" fill="rgba(26,10,10,0.8)"/>
+<circle cx="200" cy="170" r="30" fill="rgba(212,114,106,0.5)"/>
+<circle cx="200" cy="170" r="18" fill="rgba(212,114,106,0.6)"/>
+<text x="200" y="177" text-anchor="middle" fill="rgba(201,168,76,0.9)" font-family="Georgia,serif" font-style="italic" font-size="14">elf.</text>
+<text x="200" y="350" text-anchor="middle" fill="rgba(26,10,10,0.6)" font-family="Georgia,serif" font-size="15">Halo Glow Blush</text>
+</svg>
